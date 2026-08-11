@@ -10,7 +10,7 @@ vector<int> getFloorAndCeil(vector<int> nums, int x) {
             if ( nums[mid] >= x ){
                 ceil = nums[mid];
                 high = mid - 1 ;
-            }
+            } 
             else {
                 low = mid + 1;
             }
