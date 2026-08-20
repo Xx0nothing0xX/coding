@@ -16,7 +16,7 @@ vector<int> getFloorAndCeil(vector<int> nums, int x) {
             }
         }
         low = 0; high = nums.size()-1;
-        while(low<=high){
+        while(low<=high){ 
             int mid = (low + high)/2;
             if ( nums[mid] > x ){
                 high = mid - 1 ;
